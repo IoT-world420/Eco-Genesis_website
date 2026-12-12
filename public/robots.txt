@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eco-genesis.netlify.app/sitemap.xml

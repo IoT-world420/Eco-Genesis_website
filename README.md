@@ -20,7 +20,7 @@ Configure these Netlify environment variables:
 - `RESEND_API_KEY`: Resend API key, stored only in Netlify environment variables. Rotate the key previously pasted into chat before use.
 - `CONTACT_TO_EMAIL`: private destination mailbox configured only in Netlify
 - `CONTACT_FROM_EMAIL`: `EcoGenesis <onboarding@resend.dev>` for Resend sandbox testing, or a sender using a domain verified with Resend
-- `INSTAGRAM_URL`: optional official Instagram URL; leave empty until supplied
+- `INSTAGRAM_URL`:optional official Instagram URL; leave empty until supplied
 
 Set up the Resend sending domain before testing delivery. The repository cannot verify provider credentials or a real delivery. For production abuse protection, add Netlify/WAF rate limiting or a managed challenge in front of the function; the function itself provides validation, a honeypot, and request-size limits.
 
